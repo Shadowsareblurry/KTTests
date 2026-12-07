@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "dgSpecHash": "c34rdInHkow=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1103",
+      "level": "Error",
+      "message": "Не удалось найти стабильный пакет Microsoft.NET.Test.Sdk с версией\u00A0(>= 17.9.0)\r\n  - В Microsoft Visual Studio Offline Packages обнаружено несколько версий (1) [ Ближайшая версия: 17.10.0-preview-24080-01 ]",
+      "projectPath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "filePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "libraryId": "Microsoft.NET.Test.Sdk",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Не удалось найти пакет xunit. Пакеты с таким идентификатором отсутствуют в следующих источниках пакетов: Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "filePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "libraryId": "xunit",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Не удалось найти пакет xunit.runner.visualstudio. Пакеты с таким идентификатором отсутствуют в следующих источниках пакетов: Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "filePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "libraryId": "xunit.runner.visualstudio",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Не удалось найти пакет Microsoft.NETCore.App.Ref. Пакеты с таким идентификатором отсутствуют в следующих источниках пакетов: Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "filePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "libraryId": "Microsoft.NETCore.App.Ref",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Не удалось найти пакет Microsoft.WindowsDesktop.App.Ref. Пакеты с таким идентификатором отсутствуют в следующих источниках пакетов: Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "filePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "libraryId": "Microsoft.WindowsDesktop.App.Ref",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Не удалось найти пакет Microsoft.AspNetCore.App.Ref. Пакеты с таким идентификатором отсутствуют в следующих источниках пакетов: Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "filePath": "C:\\Users\\sd131\\Downloads\\kt2\\GildedRose.StudentTests.csproj",
+      "libraryId": "Microsoft.AspNetCore.App.Ref",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+KT2 — пошаговые команды (C#, xUnit, TRX)
+=========================================
+
+0) Проверка .NET SDK (любая папка):
+   dotnet --version
+   Нужен .NET SDK 8.0 (команда должна показать 8.x.x; если ошибки — SDK не установлен).
+
+1) Создать папку проекта тестов рядом с кодом (пример пути):
+   cd C:\путь\к\GildedRose-Refactoring-Kata\CSharp
+   mkdir GildedRose.StudentTests
+   cd GildedRose.StudentTests
+
+   Внутри папки должны оказаться два файла из архива КТ2:
+   - GildedRose.StudentTests.csproj
+   - GildedRoseStudentTests.cs
+
+2) Скопировать тестируемый код из репозитория в папку проекта:
+   copy ..\GildedRose\GildedRose.cs .
+   (если в репозитории файл лежит по другому относительному пути —
+   подставь фактический; проверь: dir ..\GildedRose)
+
+3) Восстановление и сборка:
+   dotnet restore
+   dotnet build
+
+   Ожидание: Build succeeded, 0 Warning(s)/Error(s) или только предупреждения.
+   Типичная ошибка: namespace not found — значит, namespace в GildedRose.cs
+   отличается от "GildedRoseKata"; тогда пришли мне первую строку файла
+   GildedRose.cs (namespace ...) — дам правку одной строкой.
+
+4) Прогон с TRX-отчётом:
+   dotnet test --logger "trx;LogFileName=results.trx"
+
+   Ожидание: Passed! - Failed: 2, Passed: 11, Total: 13
+   (упадут ConjuredBeforeDeadline и ConjuredAfterDeadline — дефект D1)
+
+   TRX-файл появится в: TestResults\results.trx
+   Для сдачи открой его текстовым редактором и убедись, что там видны
+   результаты 13 тестов; сам файл приложи к сдаче.
+
+5) Данные для закладок (пришли мне вывод):
+   dotnet --version
+   dotnet test --logger "trx;LogFileName=results.trx"   (хвост вывода с итогами)
